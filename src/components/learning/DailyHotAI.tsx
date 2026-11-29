@@ -1,5 +1,4 @@
-// Last updated: 2026-11-28T07:34:08.276Z\n      {
-        id: 4,
+// Last updated: 2026-11-29T07:08:23.678Z\n        id: 4,
         name: "langchain",
         full_name: "langchain-ai/langchain",
         description: "Building applications with LLMs through composability",
