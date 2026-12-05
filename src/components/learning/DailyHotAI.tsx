@@ -1,5 +1,4 @@
-// Last updated: 2026-12-04T00:57:21.844Z\n        html_url: "https://github.com/langchain-ai/langchain",
-        stargazers_count: 98765,
+// Last updated: 2026-12-05T07:29:10.235Z\n        stargazers_count: 98765,
         forks_count: 15432,
         language: "Python",
         topics: ["llm", "nlp", "ai", "chain"],
