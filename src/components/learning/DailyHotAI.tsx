@@ -1,5 +1,4 @@
-// Last updated: 2026-12-05T07:29:10.235Z\n        stargazers_count: 98765,
-        forks_count: 15432,
+// Last updated: 2026-12-06T07:16:39.091Z\n        forks_count: 15432,
         language: "Python",
         topics: ["llm", "nlp", "ai", "chain"],
         created_at: "2022-10-17T00:00:00Z",
