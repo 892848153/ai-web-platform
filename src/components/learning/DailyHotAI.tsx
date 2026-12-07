@@ -1,5 +1,4 @@
-// Last updated: 2026-12-06T07:16:39.091Z\n        forks_count: 15432,
-        language: "Python",
+// Last updated: 2026-12-07T07:50:40.364Z\n        language: "Python",
         topics: ["llm", "nlp", "ai", "chain"],
         created_at: "2022-10-17T00:00:00Z",
         updated_at: "2024-04-22T00:00:00Z"
