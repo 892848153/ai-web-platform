@@ -1,5 +1,4 @@
-// Last updated: 2026-12-12T14:40:11.270Z\n      {
-        id: 5,
+// Last updated: 2026-12-13T13:11:32.624Z\n        id: 5,
         name: "transformers",
         full_name: "huggingface/transformers",
         description: "🤗 Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow and JAX.",
