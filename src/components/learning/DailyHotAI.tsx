@@ -1,5 +1,4 @@
-// Last updated: 2026-12-15T19:25:16.290Z\n        full_name: "huggingface/transformers",
-        description: "🤗 Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow and JAX.",
+// Last updated: 2026-12-16T11:41:15.732Z\n        description: "🤗 Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow and JAX.",
         html_url: "https://github.com/huggingface/transformers",
         stargazers_count: 134567,
         forks_count: 26789,
