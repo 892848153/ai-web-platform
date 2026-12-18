@@ -1,5 +1,4 @@
-// Last updated: 2026-12-17T05:39:21.728Z\n        html_url: "https://github.com/huggingface/transformers",
-        stargazers_count: 134567,
+// Last updated: 2026-12-18T05:04:44.878Z\n        stargazers_count: 134567,
         forks_count: 26789,
         language: "Python",
         topics: ["transformers", "pytorch", "nlp", "deep-learning"],
