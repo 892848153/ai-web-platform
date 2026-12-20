@@ -1,5 +1,4 @@
-// Last updated: 2026-12-19T04:56:27.889Z\n        forks_count: 26789,
-        language: "Python",
+// Last updated: 2026-12-20T04:46:00.436Z\n        language: "Python",
         topics: ["transformers", "pytorch", "nlp", "deep-learning"],
         created_at: "2018-10-29T00:00:00Z",
         updated_at: "2024-04-22T00:00:00Z"
