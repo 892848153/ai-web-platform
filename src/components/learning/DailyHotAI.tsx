@@ -1,5 +1,4 @@
-// Last updated: 2026-12-24T05:54:16.982Z\n      }
-    ];
+// Last updated: 2026-12-25T05:45:44.580Z\n    ];
   };
 
   const generateMockNews = (): NewsItem[] => {
