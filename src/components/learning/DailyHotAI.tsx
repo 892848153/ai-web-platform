@@ -1,5 +1,4 @@
-// Last updated: 2026-12-26T05:40:22.412Z\n  };
-
+// Last updated: 2026-12-27T05:30:25.626Z\n
   const generateMockNews = (): NewsItem[] => {
     return [
       {
