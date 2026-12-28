@@ -1,5 +1,4 @@
-// Last updated: 2026-12-27T05:30:25.626Z\n
-  const generateMockNews = (): NewsItem[] => {
+// Last updated: 2026-12-28T06:00:13.220Z\n  const generateMockNews = (): NewsItem[] => {
     return [
       {
         title: "OpenAI Releases GPT-4 Turbo with Enhanced Reasoning Capabilities",
