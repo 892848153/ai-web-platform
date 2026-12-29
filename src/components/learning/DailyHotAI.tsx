@@ -1,5 +1,4 @@
-// Last updated: 2026-12-28T06:00:13.220Z\n  const generateMockNews = (): NewsItem[] => {
-    return [
+// Last updated: 2026-12-29T06:56:46.253Z\n    return [
       {
         title: "OpenAI Releases GPT-4 Turbo with Enhanced Reasoning Capabilities",
         url: "https://openai.com/blog/gpt-4-turbo",
