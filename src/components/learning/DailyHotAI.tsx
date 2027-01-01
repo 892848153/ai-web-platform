@@ -1,5 +1,4 @@
-// Last updated: 2026-12-31T06:01:38.747Z\n        title: "OpenAI Releases GPT-4 Turbo with Enhanced Reasoning Capabilities",
-        url: "https://openai.com/blog/gpt-4-turbo",
+// Last updated: 2027-01-01T06:34:23.467Z\n        url: "https://openai.com/blog/gpt-4-turbo",
         source: "OpenAI Blog",
         publishedAt: new Date().toISOString(),
         description: "OpenAI announces significant improvements to GPT-4 Turbo, featuring better reasoning capabilities and reduced hallucinations."
