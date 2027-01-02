@@ -1,5 +1,4 @@
-// Last updated: 2027-01-01T06:34:23.467Z\n        url: "https://openai.com/blog/gpt-4-turbo",
-        source: "OpenAI Blog",
+// Last updated: 2027-01-02T05:53:25.379Z\n        source: "OpenAI Blog",
         publishedAt: new Date().toISOString(),
         description: "OpenAI announces significant improvements to GPT-4 Turbo, featuring better reasoning capabilities and reduced hallucinations."
       },
